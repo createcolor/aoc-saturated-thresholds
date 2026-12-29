@@ -1,0 +1,22 @@
+{
+  "Participant_1.json": {
+    "url": "https://raw.githubusercontent.com/iitpvisionlab/StrictSubstitutionColorimetry/main/data/participants/Participant_1.json",
+    "content_sha256": "5fcfd17a4e49e7f51809f43a1244461196d3a83bb8a3621891ceca15d8336b37"
+  },
+  "Participant_2.json": {
+    "url": "https://raw.githubusercontent.com/iitpvisionlab/StrictSubstitutionColorimetry/main/data/participants/Participant_2.json",
+    "content_sha256": "c01370fbc083f1d14d1b34638490ec839cf1fbd633eb00bbe036dcf39435999e"
+  },
+  "Participant_3.json": {
+    "url": "https://raw.githubusercontent.com/iitpvisionlab/StrictSubstitutionColorimetry/main/data/participants/Participant_3.json",
+    "content_sha256": "bfb49b9446abecba9d4aba973a483a6400355bd68cb278e6a609f982d34adf5d"
+  },
+  "Participant_4.json": {
+    "url": "https://raw.githubusercontent.com/iitpvisionlab/StrictSubstitutionColorimetry/main/data/participants/Participant_4.json",
+    "content_sha256": "652e5688c3ab64020976be7cd408933d49022ceb483c75df1604cc3305cf71b8"
+  },
+  "witt.json": {
+    "url": "https://raw.githubusercontent.com/iitpvisionlab/StrictSubstitutionColorimetry/main/data/witt/witt.json",
+    "content_sha256": "7352bbf2f0290c0e11b0a5ab18320bf0556d38fce524f1fefe460dc9b43a8b16"
+  }
+}

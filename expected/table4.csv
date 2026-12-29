@@ -1,0 +1,13 @@
+Centre,AOC intra (NRMSE),AOC inter (NRMSE),AOC inter (STRESS),Display intra (NRMSE),Display inter (NRMSE),Display inter (STRESS)
+Grey,0.19,0.17,0.11,0.17,0.19,0.06
+Red,0.21,0.13,0.11,0.21,0.25,0.10
+Yellow,0.18,0.17,0.06,0.17,0.12,0.06
+Green,0.21,0.25,0.10,0.16,0.21,0.08
+Blue,0.21,0.17,0.10,0.23,0.28,0.11
+All standard,0.20,0.20,0.16,0.19,0.25,0.18
+Sat green,0.16,0.24,0.13,--,--,--
+Sat cyan,0.16,0.16,0.12,--,--,--
+Sat violet-blue,0.18,0.15,0.12,--,--,--
+Sat purple,0.17,0.21,0.11,--,--,--
+Sat bright red,0.18,0.24,0.08,--,--,--
+All saturated,0.17,0.21,0.16,--,--,--

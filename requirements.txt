@@ -1,0 +1,5 @@
+# Versions used for the paper (Python 3.12)
+numpy==2.4.1
+pandas==2.3.3
+colour-science==0.4.7
+scipy==1.17.0

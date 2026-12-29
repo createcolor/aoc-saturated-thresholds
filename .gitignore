@@ -1,0 +1,4 @@
+# downloaded third-party data (no licence) and generated files
+data/published/
+output/
+__pycache__/
